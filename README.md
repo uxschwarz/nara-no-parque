@@ -1,8 +1,8 @@
 # Nara no parque 🐶
 
-Um jogo de cobrinha em que Nara, uma salsichinha, passeia pelo parque, pega bolinhas e fica cada vez mais comprida. Quantas bolinhas você consegue pegar sem sair do caminho ou bater no próprio corpo?
+[Jogar no navegador](https://uxschwarz.github.io/nara-no-parque/)
 
-[🎮 Jogar Nara no parque no GitHub Pages](https://uxschwarz.github.io/nara-no-parque/)
+Um jogo de cobrinha em que Nara, uma salsichinha, passeia pelo parque, pega bolinhas e fica cada vez mais comprida. Quantas bolinhas você consegue pegar sem sair do caminho ou bater no próprio corpo?
 
 ## Como jogar
 
@@ -14,5 +14,5 @@ Feito com HTML, CSS, JavaScript e Canvas, sem dependências. Para jogar localmen
 
 ## Outros jogos da Nara
 
-- [Nara Exploradora](https://nara-exploradora.formallaugh6.chatgpt.site/)
-- [Nara e o Banquete Proibido](https://nara-banquete-berlim-29.formallaugh6.chatgpt.site/)
+- [Nara Exploradora](https://uxschwarz.github.io/nara-exploradora/)
+- [Nara e o Banquete Proibido](https://uxschwarz.github.io/nara-e-o-banquete-proibido/)
