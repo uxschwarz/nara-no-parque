@@ -2,7 +2,7 @@
 
 Um jogo de cobrinha em que Nara, uma salsichinha, passeia pelo parque, pega bolinhas e fica cada vez mais comprida. Quantas bolinhas você consegue pegar sem sair do caminho ou bater no próprio corpo?
 
-[🎮 Jogar Nara no parque no GitHub Pages](https://uxschwarz.github.io/nara-no-parque/) · [Versão no ChatGPT](https://salsichinha-no-parque-8bit.formallaugh6.chatgpt.site/)
+[🎮 Jogar Nara no parque no GitHub Pages](https://uxschwarz.github.io/nara-no-parque/)
 
 ## Como jogar
 
